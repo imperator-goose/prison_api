@@ -1,0 +1,36 @@
+### Временные файлы ###
+target/
+*.class
+*.log
+*.jar
+*.war
+*.ear
+*.db
+*.lock
+.DS_Store
+
+### Настройки IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+.settings/
+.classpath
+.project
+.metadata
+
+### Настройки VS Code ###
+.vscode/
+.settings/
+
+### Логи ###
+logs/
+log/
+
+### Файлы сборки ###
+build/
+out/
+bin/
+*.log
+
+application-secret.properties
