@@ -1,4 +1,4 @@
-package com.example.simple_crud.Service;
+package com.example.simple_crud.service;
 
 import com.example.simple_crud.dto.PrisonerDTO;
 import com.example.simple_crud.model.Prisoner;

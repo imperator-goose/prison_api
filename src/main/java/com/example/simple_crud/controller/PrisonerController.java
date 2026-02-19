@@ -1,6 +1,6 @@
-package com.example.simple_crud.Cotroller;
+package com.example.simple_crud.controller;
 
-import com.example.simple_crud.Service.PrisonerService;
+import com.example.simple_crud.service.PrisonerService;
 import com.example.simple_crud.dto.PrisonerDTO;
 import com.example.simple_crud.model.Prisoner;
 import org.springframework.beans.factory.annotation.Autowired;
